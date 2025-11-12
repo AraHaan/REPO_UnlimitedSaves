@@ -1,0 +1,9 @@
+{
+  "name": "UnlimitedSaves",
+  "version_number": "1.1.2",
+  "description": "Removes the savefile limit, allowing unlimited saves.",
+  "dependencies": [
+    "BepInEx-BepInExPack-5.4.2100"
+  ],
+  "website_url": ""
+}
